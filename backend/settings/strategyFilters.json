@@ -1,0 +1,122 @@
+{
+	"iron_condor":{
+        "strategy": "iron_condor",
+        "filters": {
+          "insider_transactions": {
+            "range": [
+              null,
+              null
+            ]
+          },
+          "short_ratio": {
+            "range": [
+              0,
+              5
+            ]
+          },
+          "total_vol": {
+            "range": [
+              10000,
+              null
+            ]
+          },
+          "stock_iv_pr": {
+            "range": [
+              0.5,
+              null
+            ]
+          },
+          "include_symbols": {
+            "equals": null
+          },
+          "expiration_date": {
+            "range": [
+              19,
+              39
+            ]
+          },
+          "earnings_date": {
+            "equals": "after"
+          },
+          "divnqxdt": {
+            "equals": null
+          },
+          "stock_score_fundamental": {
+            "range": [
+              6,
+              null
+            ]
+          },
+          "stock_score_growth": {
+            "range": [
+              6,
+              null
+            ]
+          },
+          "stock_score_technical": {
+            "range": [
+              6,
+              null
+            ]
+          },
+          "delta": {
+            "range": [
+              -0.25,
+              0.25
+            ]
+          },
+          "prob_max_profit": {
+            "range": [
+              0.6,
+              null
+            ]
+          },
+          "prob_max_loss": {
+            "range": [
+              null,
+              0.9
+            ]
+          },
+          "spread_expected_value": {
+            "range": [
+              0,
+              null
+            ]
+          },
+          "iron_condor_shape": {
+            "equals": "balanced"
+          },
+          "max_profit": {
+            "range": [
+              1,
+              null
+            ]
+          },
+          "max_loss": {
+            "range": [
+              null,
+              5
+            ]
+          },
+          "spread_profit_ratio": {
+            "range": [
+              0.3,
+              2
+            ]
+          }
+        },
+        "calculationSettings": {
+          "bid_ask_level": 0
+        },
+        "sorting": [
+          [
+            "spread_expected_value",
+            "desc"
+          ]
+        ],
+        "page": 0,
+        "cacheId": [
+          "7J0FOABZ"
+        ]
+      }
+}
